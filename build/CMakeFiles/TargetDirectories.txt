@@ -1,0 +1,3 @@
+/mnt/d/source/repos/so_m1/untitled/build/CMakeFiles/untitled.dir
+/mnt/d/source/repos/so_m1/untitled/build/CMakeFiles/edit_cache.dir
+/mnt/d/source/repos/so_m1/untitled/build/CMakeFiles/rebuild_cache.dir
